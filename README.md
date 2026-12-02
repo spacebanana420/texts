@@ -10,6 +10,7 @@ Nowadays I write everything in markdown, but old documents (2022, 2023, 2024) ar
 * **(2026)** [What Makes Life Ever-increasingly Costly](misc/costlylife.md)
 
 ## Digital Media
+* **(2026)** [The advantages of taking pictures with a tripod](media/tripod.md)
 * **(2026)** [Supersampling: Perfect Anti-aliasing for Screenshots](media/supersampling.md)
 * **(2026)** [GIMP project bit depth: which to choose (8bit vs 16bit vs 32bit)](media/gimpdepth.md)
 * **(2026)** [Comparing Different Image Formats (PNG, JPG, AVIF, TIFF, WEBP, GIF, BMP)](media/image.md)
