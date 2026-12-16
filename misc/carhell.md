@@ -167,8 +167,3 @@ Not only more space is being taken from cities and people for building more lane
 Many times the number of cars even increases, as taking space from cities and transit takes away the opportunity for people to walk, cycle and can sometimes hinder public transit networks, resulting in more people driving.
 
 The same applies to parking.
-
-## Honorable mention
-
-[NotJustBikes](https://www.youtube.com/@NotJustBikes) is a YouTube channel I follow and really like.
-His videos reveal the path we must go forward as a society, exposing the extremely powerful benefits of a nearly car-free city planning with strong public transit and cycling.
