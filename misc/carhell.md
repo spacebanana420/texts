@@ -2,23 +2,18 @@
 
 Cars have dominated modern life for decades in most places in the world, but their implementation came with huge costs.
 Their prevalence in many cities and how they operate has become a problem, but it does not have to be this way. 
-Cars take away our space, our air, our peace and our safety in a needless way.
 
-The problems of car-centric infrastructure are most intense in cities.
-A city built for cars and not for people has most of its infrastructure and space dedicated to cars. This immediately causes multiple issues.
+The problems of car-centric infrastructure are most intense in cities, but can be found outside them too.
 These issues seen below are a summary of what I talk in the next chapters:
 
-* We barely have any space to walk ourselves, having to resort to tiny, crammed sidewalks.
 * We have less space for commerce, stores, offices, housing, natural parks (and general greens) and more, as roads and parking steal all space.
-* Our air is contaminated with pollution, ruining our physical and mental health.
-* Quiet, tranquil cities where the most you hear is people and birds turn into noise hell, keeping our nervous system active long-term.
+* Our air is polluted.
+* Quiet, tranquil cities where the most you hear is people and birds become very noisy instead.
 * Public transit without dedicated lanes becomes hindered by congestion.
-* The idea of high population density changes from ideal to dystopian.
-* Cycling is harder and much more dangerous when there are too many cars.
-* Cities become hostile places where we need to look over our shoulders to make sure we are not run over by giant boxes of metal.
+* High popultation density becomes a significant problem without more efficient transport.
+* Cycling is harder and much more dangerous when there are too many cars and they are too fast.
+* Cities become hostile places where we need to look over our shoulders to make sure we are not run over.
 * Our wealth is hindered by the price of the car/leasing, insurance, fuel.
-* Highways and many roads need constant maintenance (paid with our taxes) due to the weight of cars wearing out the floor.
-* We become sedentary as drivers walk much less, and those who walk have fewer opportunities and fewer good places for it.
 
 
 ## Costs and inefficiency
