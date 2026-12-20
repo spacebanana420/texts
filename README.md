@@ -38,7 +38,6 @@ Nowadays I write everything in markdown, but old documents (2022, 2023, 2024) ar
 * **(2026)** [UNIX Design Beauty: piping and pseudo-files](computing/unixapi.md)
 * **(2026)** [Java is a great and misunderstood language](computing/java.md)
 * **(2026)** [IDE vs code editor: monolith vs modular](computing/codeeditors.md)
-* **(2026)** [My programming workflow (as of early 2026)](computing/codeworkflow.md)
 
 ## Other texts/documents
 * **(2026)** [From Broken to Tree](gardening/brokenbranch.md)
