@@ -23,58 +23,62 @@ These issues seen below are a summary of what I talk in the next chapters:
 
 ## Costs and inefficiency
 
-Cars are incredibly and ever-increasingly costly. Driving lessons, driving license, buying a car or leasing, gas, insurance, highway tolls, paid parking.
-In car-dominant culture, we are bound to these costs, which are overwhelmingly higher than a metro pass + bicycle.
+Cars are very costly. Driving lessons, driving license, buying a car or leasing, gas, insurance, highway tolls, paid parking.
+We are bound to these costs.
 
-Cars are also energetically inefficient, which is one of the reasons they ruin cities.
-Cars are huge and heavy, and most of the times (especially in commuting) transport 1 person only.
-The amount of space you need to transport a person is significantly more than if that person was riding a bicycle, scooter or even a motorcycle.
+Cars are huge and heavy, and most of the times (especially in commuting) they are used to transport only 1 person.
+The amount of space you need to transport a person is significantly higher than if that person was riding a bicycle or a motorcycle.
 Public transport is also significantly more efficient with space, as a single tram can carry around 120 to 170 people on average, depending on the model.
-That's 120 to 170 fewer cars on the road using the equivalent space of half a dozen of them!!!
+If the vehicle wastes too much space for every person, it needs to take away space from cities and any pedestrial zones.
 
-Due to their weight, cars are incredibly energetically inefficient. The amount of kinetic energy you need to move at a certain speed increases as the weight increases.
-A bicycle, weighing on average 10 to 18kg, is incredibly light when combined with 1 person, compared to a 1600kg to 3000kg car that transports 1 person.
-Energy costs money and costs our environment. A metro or train is significantly heavier than a car, but transports an overwhelmingly higher amount of people, and so the energy/person ratio is very decent.
+Due to their weight, cars are not energetically efficient.
+The amount of kinetic energy you need to move at a certain speed increases as the weight increases.
+A bicycle, weighing on average 10kg to 18kg, is incredibly light when combined with 1 person, compared to a 1600kg to 3000kg car that transports 1 person.
+Energy costs money and requires more fuel, which harms the environment. A metro or train is significantly heavier than a car, but transports an overwhelmingly higher amount of people, and so the energy/person ratio is very decent.
 
 
 ## Traffic and parking
 
 Traffic and parking are a problem that affects everyone, but it's one of the problems drivers themselves feel the most.
 Once there are too many cars, driving and parking becomes impossible as you take so long to move mere metres and the stress is huge for finding parking.
+Without decreasing the amount of cars on the road, you can only make even more parking, which takes away space for cities and human life.
 
 
-## Harm to our health and joy
+## Our physical health
 
-Cars promote sedentarism, depression, anxiety and more.
-Sedentarism comes from the strong reliance on using a car to go anywhere, as opposed to walking or cycling.
-Rail infrastructure does not promote this as you still have to walk and cycle before and after you enter the metro/train.
-Some people become so dependent on the poisonous comfort of the car that they drive it to travel 1 to 3km in a city!
-
-Then we do not have a naturally healthy lifestyle that blends seamlessly with our daily life and work.
-Many people then artificially induce health into our life with gym memberships and more.
+The convenience and comfort of being inside a car in a cold and rainy day is undeniable, but if we only ever use cars as our means of transport then we naturally become more sedentary.
+We lose the habit of integrating physical effort into our daily routine, then to compensate we have to force our way into a healthier life by deliberately performing physical exercise in our free time instead through gyms or similar means.
 
 
-## Safety for the car, harm to the person
+## Safety risks
 
-Cars are marketed as safe, and specific models are marketed as safer than others. This is true, the car is safe for the driver and passengers, but it's very dangerous for anyone outside.
+Cars are marketed as safe, and specific models are marketed as safer than others.
+This is true, the car is safe for the driver and passengers, except very dangerous for anyone outside.
 
-Cars are metal giants, usually at above 2000kg weight. A car at any speed above 20km/h can be considered dangerous, and accidents happen.
-People, cyclists and even motorcycle drivers can be hit or run over. Cars used to be thinner, lighter and smaller, but the "safety" snowball effect began.
-Newer models were made bigger and heavier, to be safer for the driver at the cost of making everyone less safe. Then, everyone else needs a big vehicle as well to feel safe.
+Cars are metal giants, usually at above 2000kg weight.
+A car at any speed above 20km/h can be considered dangerous, and accidents happen.
+People, cyclists and even motorcycle drivers can be hit or run over.
+
+Cars used to be thinner, lighter and smaller, but the "safety" snowball effect began.
+Newer models were made bigger and heavier under the excuse that they are safer for the driver but at the cost of making everyone less safe.
+Once bigger vehicles entered the road, other people felt the need to have a bigger vehicle as well to feel safe, making the road even less safe and resulting in even more people opting for the metal giants.
 
 
 ## Cycling and dense cities
 
 Dense cities are among the most harmed by cars for the reasons said above, but they are also among the best for cycling.
-A city that is considered dense tends to have lower distances between points of interest, whether it is restaurants, home, transit, groceries, parks or general commerce.
+A city that is considered dense tends to have lower distances between points of interest, whether it is restaurants, work, home, transit, groceries, parks or general commerce.
 
-These cities are very good for cycling, even for people not used to it. Even in countries where the car dominates, you can find people cycling in these cities.
-Some do it for pleasure, others for transportation, and many for both.
+These cities are very good for cycling, even for people not used to it.
+Even in countries where the car dominates, you can find people cycling in these cities.
+
+Cycling becomes much more effortless once the travel distance decreases.
+The travel time gap between cars and bicycles narrows significantly in denser cities as cars cannot go fast there. 
 
 
-## Importance of green
+## Vegetation in cities
 
-Green cities are more important than ever for the environment, to protect us from the sun, and to overwhelmingly make them prettier.
+Green cities are more important than ever for the environment, to protect us from the sun, and to make them prettier.
 Walkable cities tend to be greener as they have more space for vegetation. If all our space is reserved for cars and parking, our cities become concrete jungles.
 
 
@@ -104,27 +108,6 @@ Anyone who has ever compared a dystopian city full of cars to a green and well-d
 The immediate reaction for the former is "I would never want to live here" and for the latter "I would love living here".
 
 
-## Europe
-
-Netherlands and Denmark are considered to be some of the countries with the best livable spaces and city planning in the world.
-The Netherlands ranks at the top for cycling and public transit, with people strongly admiring how great it is to live exactly because of the abundance of vast and efficient public transportation combined with widespread cycling and fewer cars and parking.
-Denmark has a similar culture, with cycling being rampant especially in Copenhagen. Public transit is great as well.
-Switzerland is known for having "the best public infrastructure in the world", with 1 system that connects the various transport methods, from train to metro to bus to tram.
-
-Southern Europe is not as known for its rail qualities nearly as much, and car dependency is notably higher.
-
-
-## USA
-
-The USA is known for having one of the worst urban planning ever: concrete jungles, congestion, noise and pollution, weak public transit, less cycling, fewer people walking, etc.
-
-USA was built with a strong financial influence for the automobile lobby.
-While the country originally grew with an extremely strong affinity to cycling, car companies quickly made sure that would be over soon.
-
-The country was built for cars, not people, it was designed so that car use is mandatory for nearly everything, and everything being spread out does not help at all.
-Regardless, today Americans could have had a train network that connects the various cities and states, they are more than capable financially as a country, but all that money is going to places it shouldn't be instead.
-
-
 ## Public transit snowball effect
 
 Rail transit tends to be excellent or at the very least decent even in car-dominant cities and countries for having a dedicated lane.
@@ -150,6 +133,7 @@ Nations that grew economically and culturally but invested their wealth into the
 
 Countries that lack this wealth or put it where it shouldn't be (war, corruption, etc) are countries that cannot or do not want to improve the life for its people.
 As result, general quality of life and work there will be much worse, and train networks will be weak if even present at all.
+
 
 ## Why more lanes and parking don't fix the problem
 
