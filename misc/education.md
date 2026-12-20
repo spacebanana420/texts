@@ -108,10 +108,6 @@ With credentialism going rampant to fuel the business of institutions, merit is 
 
 The credentialist pre-requirements for becoming a teacher, especially a university professor, creates a survivorship bias in which the majority of active teachers will be overwhelmingly in favour of how things currently are. This stalls evolution and progress of the school system and can even make it worse over time.
 
-## Post-school arrogance
-
-Those who were benefited by these unfair and inaccurate schooling, evaluation and admission methods of all kinds tend to be more arrogant about it, considering people without the same credential as them as inferior, unworthy and incapable. This is not so much a school problem as it is a people problem, it vastly depends on the person in question.
-
 ## Conclusion
 
 The education system is flawed in deep ways, from the teaching and learning methods to evaluation to admission to the very abuse of physical and mental health of the students. It's designed in an outdated way that prioritizes being obedient and memorizing procedures over true mastery and in-depth understanding of a domain followed by creation, all while creating a huge pressure on the students and consuming their whole lives until they graduate. Things are unlikely to change in any notable way for the near and possibly far future due to survivorship bias, institution business, credentialism and ignorance of the teachers, directors and education ministries.
