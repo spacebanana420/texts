@@ -1,16 +1,10 @@
 # The Problems Cars Bring to our Life
 
-Cars have dominated modern life for decades in most places in the world, but at huge costs.
-Their prevalence in many cities has become disastrous, but it does not have to be this way.
-People begin to notice, changes need to happen, and the landscape is improving, but there is still a lot to go.
+Cars have dominated modern life for decades in most places in the world, but their implementation came with huge costs.
+Their prevalence in many cities and how they operate has become a problem, but it does not have to be this way. 
+Cars take away our space, our air, our peace and our safety in a needless way.
 
-We do not have to live in car-focused concrete jungles.
-Life can be so much better in a way that makes you think "wow, living in the city is truly great, population density can be good after all".
-
-
-## Quick summary
-
-The problems of car-centric infrastructure are most intense in cities. Cars take away our space, our air, our silence and our safety.
+The problems of car-centric infrastructure are most intense in cities.
 A city built for cars and not for people has most of its infrastructure and space dedicated to cars. This immediately causes multiple issues.
 These issues seen below are a summary of what I talk in the next chapters:
 
